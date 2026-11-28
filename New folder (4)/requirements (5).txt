@@ -1,0 +1,20 @@
+# Core Bale transport (aiohttp is required by python-bale-bot itself)
+python-bale-bot==2.5.0
+aiohttp==3.9.1
+
+# Image/OCR features
+Pillow
+pytesseract
+
+# Pronunciation fallback (kept in code; optional if API transcription succeeds)
+SpeechRecognition
+pydub
+
+# Persian/Arabic text rendering helpers
+arabic-reshaper
+python-bidi
+
+# Intentionally NOT installed here:
+# - imageio-ffmpeg: bundles a large FFmpeg binary and consumes significant disk space.
+#   pydub will use a system ffmpeg if WispByte provides one.
+# - pypdf: the current Bale main file does not import/use it.
